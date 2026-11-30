@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Comprehensive HTML & CSS Cheat Sheet</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1;
+        }
+
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 34px;
+        }
+
+        h2 {
+            color: #2980b9;
+            margin-top: 20px;
+            border-bottom: 2px solid #2980b9;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            color: #e67e22;
+            margin-top: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #34495e;
+            color: white;
+            font-size: 1.1em;
+        }
+
+        th:nth-child(1) {
+            width: 20%;
+        }
+
+        th:nth-child(2) {
+            width: 40%;
+        }
+
+        th:nth-child(3) {
+            width: 40%;
+        }
+
+        tr:nth-child(even) {
+            background-color: #fcfcfc;
+        }
+
+        code.tag {
+            background-color: #eee;
+            padding: 2px 6px;
+            border-radius: 4px;
+            color: #c0392b;
+            font-size: 1.05em;
+            font-family: Consolas, monospace;
+            display: inline-block;
+            margin-bottom: 4px;
+        }
+
+        code.example {
+            background-color: #282c34;
+            color: #abb2bf;
+            padding: 8px;
+            border-radius: 4px;
+            display: block;
+            font-family: Consolas, monospace;
+            white-space: pre-wrap;
+            font-size: 0.9em;
+        }
+
+        .css-prop {
+            color: #56b6c2;
+        }
+
+        .css-val {
+            color: #98c379;
+        }
+
+        .html-tag {
+            color: #e06c75;
+        }
+
+        .html-attr {
+            color: #d19a66;
+        }
+
+        .html-val {
+            color: #98c379;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>HTML & CSS Sheet</h1>
+    <!-- <p>A structured reference guide with code examples.</p> -->
+
+    <!-- HTML SECTION -->
+    <h2>1. HTML Elements Reference</h2>
+
+    <h3>Document Structure & Metadata</h3>
+    <table>
+        <tr>
+            <th>Element</th>
+            <th>Description</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;html&gt;</code></td>
+            <td>Root element of an HTML page.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">html</span> <span class="html-attr">lang</span>=<span class="html-val">"en"</span>&gt;<br>  ...<br>&lt;/<span class="html-tag">html</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;head&gt;</code></td>
+            <td>Contains meta-information, title, scripts.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">head</span>&gt;<br>  &lt;<span class="html-tag">title</span>&gt;My Page&lt;/<span class="html-tag">title</span>&gt;<br>&lt;/<span class="html-tag">head</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;title&gt;</code></td>
+            <td>Document title in the browser tab.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">title</span>&gt;Cheat Sheet&lt;/<span class="html-tag">title</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;body&gt;</code></td>
+            <td>Contains all visible content.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">body</span>&gt;<br>  &lt;<span class="html-tag">h1</span>&gt;Hello&lt;/<span class="html-tag">h1</span>&gt;<br>&lt;/<span class="html-tag">body</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;meta&gt;</code></td>
+            <td>Defines metadata (charset, viewport).</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">meta</span> <span class="html-attr">charset</span>=<span class="html-val">"UTF-8"</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;link&gt;</code></td>
+            <td>Links to external resources (CSS).</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">link</span> <span class="html-attr">rel</span>=<span class="html-val">"stylesheet"</span> <span class="html-attr">href</span>=<span class="html-val">"style.css"</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;base&gt;</code></td>
+            <td>Sets base URL for relative URLs.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">base</span> <span class="html-attr">href</span>=<span class="html-val">"https://example.com/"</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;!-- --&gt;</code></td>
+            <td>HTML comments.</td>
+            <td><code class="example">&lt;!-- This is a comment --&gt;</code></td>
+        </tr>
+    </table>
+
+    <h3>Text & Formatting</h3>
+    <table>
+        <tr>
+            <th>Element</th>
+            <th>Description</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;h1&gt; to &lt;h6&gt;</code></td>
+            <td>Headings. h1 is most important.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">h1</span>&gt;Main Title&lt;/<span class="html-tag">h1</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;p&gt;</code></td>
+            <td>Paragraph.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">p</span>&gt;This is a paragraph.&lt;/<span class="html-tag">p</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;br&gt;</code> &amp; <code class="tag">&lt;hr&gt;</code></td>
+            <td>Line break / Thematic break (line).</td>
+            <td><code
+                    class="example">Line 1&lt;<span class="html-tag">br</span>&gt;Line 2<br>&lt;<span class="html-tag">hr</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;strong&gt;</code> &amp; <code class="tag">&lt;em&gt;</code></td>
+            <td>Semantic bold / italic text.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">strong</span>&gt;Bold&lt;/<span class="html-tag">strong</span>&gt;, &lt;<span class="html-tag">em</span>&gt;Italic&lt;/<span class="html-tag">em</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;del&gt;</code> &amp; <code class="tag">&lt;ins&gt;</code></td>
+            <td>Deleted / Inserted text.</td>
+            <td><code
+                    class="example">Price: &lt;<span class="html-tag">del</span>&gt;$20&lt;/<span class="html-tag">del</span>&gt; &lt;<span class="html-tag">ins</span>&gt;$10&lt;/<span class="html-tag">ins</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;mark&gt;</code> &amp; <code class="tag">&lt;small&gt;</code></td>
+            <td>Highlighted / Smaller text.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">mark</span>&gt;Highlight&lt;/<span class="html-tag">mark</span>&gt;, &lt;<span class="html-tag">small</span>&gt;Copyright&lt;/<span class="html-tag">small</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;abbr&gt;</code></td>
+            <td>Abbreviation.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">abbr</span> <span class="html-attr">title</span>=<span class="html-val">"HyperText Markup Language"</span>&gt;HTML&lt;/<span class="html-tag">abbr</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;blockquote&gt;</code> &amp; <code class="tag">&lt;q&gt;</code></td>
+            <td>Block / Inline quotation.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">blockquote</span>&gt;To be or not to be&lt;/<span class="html-tag">blockquote</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;code&gt;</code> &amp; <code class="tag">&lt;pre&gt;</code></td>
+            <td>Code snippets. Pre preserves spaces.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">pre</span>&gt;&lt;<span class="html-tag">code</span>&gt;x = 5;&lt;/<span class="html-tag">code</span>&gt;&lt;/<span class="html-tag">pre</span>&gt;</code>
+            </td>
+        </tr>
+    </table>
+
+    <h3>Lists & Tables</h3>
+    <table>
+        <tr>
+            <th>Element</th>
+            <th>Description</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;ul&gt;</code>, <code class="tag">&lt;ol&gt;</code>, <code
+                    class="tag">&lt;li&gt;</code></td>
+            <td>Unordered / Ordered lists &amp; items.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">ul</span>&gt;<br>  &lt;<span class="html-tag">li</span>&gt;Apples&lt;/<span class="html-tag">li</span>&gt;<br>&lt;/<span class="html-tag">ul</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;dl&gt;</code>, <code class="tag">&lt;dt&gt;</code>, <code
+                    class="tag">&lt;dd&gt;</code></td>
+            <td>Description lists (Term/Description).</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">dl</span>&gt;<br>  &lt;<span class="html-tag">dt</span>&gt;HTML&lt;/<span class="html-tag">dt</span>&gt;<br>  &lt;<span class="html-tag">dd</span>&gt;Markup Language&lt;/<span class="html-tag">dd</span>&gt;<br>&lt;/<span class="html-tag">dl</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;table&gt;</code>, <code class="tag">&lt;tr&gt;</code>, <code
+                    class="tag">&lt;th&gt;</code>, <code class="tag">&lt;td&gt;</code></td>
+            <td>Table, Row, Header Cell, Data Cell.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">table</span>&gt;<br>  &lt;<span class="html-tag">tr</span>&gt;&lt;<span class="html-tag">th</span>&gt;Name&lt;/<span class="html-tag">th</span>&gt;&lt;/<span class="html-tag">tr</span>&gt;<br>  &lt;<span class="html-tag">tr</span>&gt;&lt;<span class="html-tag">td</span>&gt;Rahul&lt;/<span class="html-tag">td</span>&gt;&lt;/<span class="html-tag">tr</span>&gt;<br>&lt;/<span class="html-tag">table</span>&gt;</code>
+            </td>
+        </tr>
+    </table>
+
+    <h3>Forms & Inputs</h3>
+    <table>
+        <tr>
+            <th>Element</th>
+            <th>Description</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;form&gt;</code></td>
+            <td>Container for user input.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">form</span> <span class="html-attr">action</span>=<span class="html-val">"/submit"</span>&gt;...&lt;/<span class="html-tag">form</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;input&gt;</code></td>
+            <td>Input field. Types: text, password, email, number, date, checkbox, radio, file, submit.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">input</span> <span class="html-attr">type</span>=<span class="html-val">"email"</span> <span class="html-attr">placeholder</span>=<span class="html-val">"Email"</span>&gt;<br>&lt;<span class="html-tag">input</span> <span class="html-attr">type</span>=<span class="html-val">"checkbox"</span>&gt; Accept</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;textarea&gt;</code></td>
+            <td>Multi-line text input.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">textarea</span> <span class="html-attr">rows</span>=<span class="html-val">"4"</span>&gt;&lt;/<span class="html-tag">textarea</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;select&gt;</code> &amp; <code class="tag">&lt;option&gt;</code></td>
+            <td>Drop-down list.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">select</span>&gt;<br>  &lt;<span class="html-tag">option</span> <span class="html-attr">value</span>=<span class="html-val">"BCA"</span>&gt;BCA&lt;/<span class="html-tag">option</span>&gt;<br>&lt;/<span class="html-tag">select</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;label&gt;</code></td>
+            <td>Clickable label for inputs.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">label</span> <span class="html-attr">for</span>=<span class="html-val">"user"</span>&gt;Name:&lt;/<span class="html-tag">label</span>&gt;<br>&lt;<span class="html-tag">input</span> <span class="html-attr">id</span>=<span class="html-val">"user"</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;fieldset&gt;</code> &amp; <code class="tag">&lt;legend&gt;</code></td>
+            <td>Groups form fields with a caption.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">fieldset</span>&gt;<br>  &lt;<span class="html-tag">legend</span>&gt;Login&lt;/<span class="html-tag">legend</span>&gt;<br>&lt;/<span class="html-tag">fieldset</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;datalist&gt;</code></td>
+            <td>Autocomplete options for an input.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">input</span> <span class="html-attr">list</span>=<span class="html-val">"browsers"</span>&gt;<br>&lt;<span class="html-tag">datalist</span> <span class="html-attr">id</span>=<span class="html-val">"browsers"</span>&gt;<br>  &lt;<span class="html-tag">option</span> <span class="html-attr">value</span>=<span class="html-val">"Chrome"</span>&gt;<br>&lt;/<span class="html-tag">datalist</span>&gt;</code>
+            </td>
+        </tr>
+    </table>
+
+    <h3>Semantic HTML & Media</h3>
+    <table>
+        <tr>
+            <th>Element</th>
+            <th>Description</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;div&gt;</code> &amp; <code class="tag">&lt;span&gt;</code></td>
+            <td>Generic block / inline containers.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">div</span> <span class="html-attr">class</span>=<span class="html-val">"card"</span>&gt;...&lt;/<span class="html-tag">div</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;header&gt;</code>, <code class="tag">&lt;nav&gt;</code>, <code
+                    class="tag">&lt;main&gt;</code>, <code class="tag">&lt;footer&gt;</code></td>
+            <td>Semantic layout regions.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">header</span>&gt;Logo &amp; Nav&lt;/<span class="html-tag">header</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;a&gt;</code></td>
+            <td>Hyperlink.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">a</span> <span class="html-attr">href</span>=<span class="html-val">"page.html"</span>&gt;Link&lt;/<span class="html-tag">a</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;img&gt;</code></td>
+            <td>Embeds an image.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">img</span> <span class="html-attr">src</span>=<span class="html-val">"pic.jpg"</span> <span class="html-attr">alt</span>=<span class="html-val">"Desc"</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;audio&gt;</code> &amp; <code class="tag">&lt;video&gt;</code></td>
+            <td>Embeds sound/video.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">video</span> <span class="html-attr">controls</span> <span class="html-attr">src</span>=<span class="html-val">"vid.mp4"</span>&gt;&lt;/<span class="html-tag">video</span>&gt;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code class="tag">&lt;details&gt;</code> &amp; <code class="tag">&lt;summary&gt;</code></td>
+            <td>Collapsible disclosure widget.</td>
+            <td><code
+                    class="example">&lt;<span class="html-tag">details</span>&gt;<br>  &lt;<span class="html-tag">summary</span>&gt;FAQ&lt;/<span class="html-tag">summary</span>&gt;<br>  &lt;<span class="html-tag">p</span>&gt;Answer here.&lt;/<span class="html-tag">p</span>&gt;<br>&lt;/<span class="html-tag">details</span>&gt;</code>
+            </td>
+        </tr>
+    </table>
+
+
+    <!-- CSS SECTION -->
+    <h2>2. CSS Properties & Selectors Reference</h2>
+
+    <h3>CSS Selectors & Pseudo-classes</h3>
+    <table>
+        <tr>
+            <th>Selector</th>
+            <th>Description</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td><strong>Universal &amp; Tag</strong></td>
+            <td>Selects all or specific elements.</td>
+            <td><code
+                    class="example">* { <span class="css-prop">margin</span>: <span class="css-val">0</span>; }<br>p { <span class="css-prop">color</span>: <span class="css-val">red</span>; }</code>
+            </td>
+        </tr>
+        <tr>
+            <td><strong>Class &amp; ID</strong></td>
+            <td>Selects by class (.) or ID (#).</td>
+            <td><code
+                    class="example">.card { <span class="css-prop">padding</span>: <span class="css-val">10px</span>; }<br>#header { <span class="css-prop">background</span>: <span class="css-val">blue</span>; }</code>
+            </td>
+        </tr>
+        <tr>
+            <td><strong>Combinators</strong></td>
+            <td>Descendant (space) or Child (>).</td>
+            <td><code
+                    class="example">div p { <span class="css-prop">color</span>: <span class="css-val">red</span>; }<br>div &gt; p { <span class="css-prop">color</span>: <span class="css-val">blue</span>; }</code>
+            </td>
+        </tr>
+        <tr>
+            <td><strong>Pseudo-classes</strong></td>
+            <td>States: <code>:hover</code>, <code>:focus</code>, <code>:nth-child()</code></td>
+            <td><code
+                    class="example">a:hover { <span class="css-prop">color</span>: <span class="css-val">green</span>; }<br>input:focus { <span class="css-prop">border</span>: <span class="css-val">solid</span>; }</code>
+            </td>
+        </tr>
+        <tr>
+            <td><strong>Pseudo-elements</strong></td>
+            <td>Parts: <code>::before</code>, <code>::after</code>, <code>::placeholder</code></td>
+            <td><code
+                    class="example">h1::before { <span class="css-prop">content</span>: <span class="css-val">"★ "</span>; }</code>
+            </td>
+        </tr>
+    </table>
+
+    <h3>Colors, Text & Backgrounds</h3>
+    <table>
+        <tr>
+            <th>Property</th>
+            <th>Description</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td><code>color</code></td>
+            <td>Text color (Hex, RGB, Name).</td>
+            <td><code
+                    class="example"><span class="css-prop">color</span>: <span class="css-val">#ff0000</span>;<br><span class="css-prop">color</span>: <span class="css-val">rgba(0,0,0,0.5)</span>;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>font-size</code> &amp; <code>font-family</code></td>
+            <td>Text size and typeface.</td>
+            <td><code
+                    class="example"><span class="css-prop">font-size</span>: <span class="css-val">16px</span>;<br><span class="css-prop">font-family</span>: <span class="css-val">Arial, sans-serif</span>;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>text-align</code></td>
+            <td>Alignment (left, center, right).</td>
+            <td><code
+                    class="example"><span class="css-prop">text-align</span>: <span class="css-val">center</span>;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>line-height</code></td>
+            <td>Vertical space between lines.</td>
+            <td><code
+                    class="example"><span class="css-prop">line-height</span>: <span class="css-val">1.5</span>;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>background-color</code></td>
+            <td>Solid background color.</td>
+            <td><code
+                    class="example"><span class="css-prop">background-color</span>: <span class="css-val">#f0f0f0</span>;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>background-image</code></td>
+            <td>Background image and sizing.</td>
+            <td><code
+                    class="example"><span class="css-prop">background-image</span>: <span class="css-val">url('bg.jpg')</span>;<br><span class="css-prop">background-size</span>: <span class="css-val">cover</span>;</code>
+            </td>
+        </tr>
+    </table>
+
+    <h3>Box Model & Layout</h3>
+    <table>
+        <tr>
+            <th>Property</th>
+            <th>Description</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td><code>box-sizing</code></td>
+            <td>Includes padding/border in width.</td>
+            <td><code
+                    class="example"><span class="css-prop">box-sizing</span>: <span class="css-val">border-box</span>;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>margin</code> &amp; <code>padding</code></td>
+            <td>Space outside / inside border.</td>
+            <td><code
+                    class="example"><span class="css-prop">margin</span>: <span class="css-val">10px 20px</span>;<br><span class="css-prop">padding</span>: <span class="css-val">15px</span>;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>border</code></td>
+            <td>Line around the element.</td>
+            <td><code
+                    class="example"><span class="css-prop">border</span>: <span class="css-val">1px solid black</span>;<br><span class="css-prop">border-radius</span>: <span class="css-val">5px</span>;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>width</code> &amp; <code>height</code></td>
+            <td>Element dimensions.</td>
+            <td><code
+                    class="example"><span class="css-prop">width</span>: <span class="css-val">100%</span>;<br><span class="css-prop">max-width</span>: <span class="css-val">600px</span>;</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>display</code></td>
+            <td>Flow layout behavior.</td>
+            <td><code
+                    class="example"><span class="css-prop">display</span>: <span class="css-val">block</span>; /* or inline, flex */</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>position</code></td>
+            <td>Positioning method (relative, absolute, fixed).</td>
+            <td><code
+                    class="example"><span class="css-prop">position</span>: <span class="css-val">absolute</span>;<br><span class="css-prop">top</span>: <span class="css-val">20px</span>; <span class="css-prop">right</span>: <span class="css-val">0</span>;</code>
+            </td>
+        </tr>
+    </table>
+
+    <h3>Flexbox & Grid (Modern Layout)</h3>
+    <table>
+        <tr>
+            <th>Property</th>
+            <th>Description</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td><code>display: flex;</code></td>
+            <td>1D Layout container.</td>
+            <td><code
+                    class="example">.flex-container {<br>  <span class="css-prop">display</span>: <span class="css-val">flex</span>;<br>  <span class="css-prop">justify-content</span>: <span class="css-val">space-between</span>;<br>  <span class="css-prop">align-items</span>: <span class="css-val">center</span>;<br>  <span class="css-prop">gap</span>: <span class="css-val">20px</span>;<br>}</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>display: grid;</code></td>
+            <td>2D Layout container.</td>
+            <td><code
+                    class="example">.grid-container {<br>  <span class="css-prop">display</span>: <span class="css-val">grid</span>;<br>  <span class="css-prop">grid-template-columns</span>: <span class="css-val">1fr 1fr</span>;<br>  <span class="css-prop">gap</span>: <span class="css-val">15px</span>;<br>}</code>
+            </td>
+        </tr>
+    </table>
+
+    <h3>Responsive Design & Animations</h3>
+    <table>
+        <tr>
+            <th>Property</th>
+            <th>Description</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td><code>@media</code></td>
+            <td>Media queries for responsive design.</td>
+            <td><code
+                    class="example">@media (<span class="css-prop">max-width</span>: <span class="css-val">768px</span>) {<br>  .container { <span class="css-prop">flex-direction</span>: <span class="css-val">column</span>; }<br>}</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>transition</code></td>
+            <td>Smooth property changes.</td>
+            <td><code
+                    class="example">button { <span class="css-prop">transition</span>: <span class="css-val">background 0.3s</span>; }</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>transform</code></td>
+            <td>Scale, rotate, translate element.</td>
+            <td><code
+                    class="example">.box:hover { <span class="css-prop">transform</span>: <span class="css-val">scale(1.1)</span>; }</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>animation</code></td>
+            <td>Keyframe based animations.</td>
+            <td><code
+                    class="example">@keyframes slide {<br>  from { <span class="css-prop">transform</span>: <span class="css-val">translateX(0)</span>; }<br>  to { <span class="css-prop">transform</span>: <span class="css-val">translateX(100px)</span>; }<br>}<br>.box { <span class="css-prop">animation</span>: <span class="css-val">slide 2s infinite</span>; }</code>
+            </td>
+        </tr>
+    </table>
+
+    <h2>3. Master Code Example</h2>
+    <p>Below is a single, comprehensive HTML and CSS example combining many of the tags and properties discussed above.
+    </p>
+
+    <pre><code class="example">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Beginner HTML &amp; CSS Example&lt;/title&gt;
+  &lt;style&gt;
+    /* Basic Page Styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Header and Footer */
+    header, footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* Navigation Bar using Flexbox */
+    nav {
+      background-color: #0066cc;
+      padding: 10px;
+    }
+
+    nav ul {
+      list-style-type: none;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav li {
+      margin: 0 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: yellow;
+    }
+
+    /* Main Content Layout using Grid */
+    main {
+      padding: 20px;
+      margin: 0 auto;
+      max-width: 900px;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+    }
+    
+    article {
+      padding-right: 20px;
+    }
+
+    /* Text &amp; Formatting */
+    h1, h2, h3 {
+      color: #0066cc;
+    }
+
+    mark {
+      background-color: yellow;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td {
+      border: 1px solid black;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #0066cc;
+      color: white;
+    }
+
+    /* Forms */
+    form {
+      background-color: white;
+      padding: 20px;
+      border: 1px solid #ccc;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      box-sizing: border-box; /* keeps padding inside width */
+    }
+
+    button {
+      background-color: #0066cc;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* Responsive Design (Mobile view) */
+    @media (max-width: 600px) {
+      main {
+        display: block; /* Turns off the grid on small screens */
+      }
+      nav ul {
+        display: block; /* Stacks the links */
+        text-align: center;
+      }
+      nav li {
+        margin-bottom: 10px;
+      }
+      article {
+        padding-right: 0;
+        margin-bottom: 20px;
+      }
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;header&gt;
+    &lt;h1&gt;My First Website&lt;/h1&gt;
+    &lt;p&gt;Learning HTML and CSS is fun!&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#"&gt;About&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+
+  &lt;main&gt;
+    &lt;article&gt;
+      &lt;h2&gt;Welcome to the Course&lt;/h2&gt;
+      &lt;p&gt;This paragraph shows &lt;strong&gt;bold text&lt;/strong&gt;, &lt;em&gt;italic text&lt;/em&gt;, and &lt;mark&gt;highlighted text&lt;/mark&gt;.&lt;/p&gt;
+      
+      &lt;blockquote&gt;
+        "HTML is the structure, CSS is the style."
+      &lt;/blockquote&gt;
+
+      &lt;h3&gt;Student Grades Table&lt;/h3&gt;
+      &lt;table&gt;
+        &lt;thead&gt;
+          &lt;tr&gt;
+            &lt;th&gt;Name&lt;/th&gt;
+            &lt;th&gt;Subject&lt;/th&gt;
+            &lt;th&gt;Score&lt;/th&gt;
+          &lt;/tr&gt;
+        &lt;/thead&gt;
+        &lt;tbody&gt;
+          &lt;tr&gt;
+            &lt;td&gt;Rahul&lt;/td&gt;
+            &lt;td&gt;HTML&lt;/td&gt;
+            &lt;td&gt;95&lt;/td&gt;
+          &lt;/tr&gt;
+          &lt;tr&gt;
+            &lt;td&gt;Anita&lt;/td&gt;
+            &lt;td&gt;CSS&lt;/td&gt;
+            &lt;td&gt;88&lt;/td&gt;
+          &lt;/tr&gt;
+        &lt;/tbody&gt;
+      &lt;/table&gt;
+    &lt;/article&gt;
+
+    &lt;aside&gt;
+      &lt;form&gt;
+        &lt;fieldset&gt;
+          &lt;legend&gt;Contact Us&lt;/legend&gt;
+          
+          &lt;label for="name"&gt;Name:&lt;/label&gt;
+          &lt;input type="text" id="name" placeholder="Enter your name" required&gt;
+          
+          &lt;label for="email"&gt;Email:&lt;/label&gt;
+          &lt;input type="email" id="email" placeholder="Enter your email" required&gt;
+          
+          &lt;label for="course"&gt;Course:&lt;/label&gt;
+          &lt;select id="course"&gt;
+            &lt;option value="bca"&gt;BCA&lt;/option&gt;
+            &lt;option value="bsc"&gt;BSc CS&lt;/option&gt;
+          &lt;/select&gt;
+          
+          &lt;label for="msg"&gt;Message:&lt;/label&gt;
+          &lt;textarea id="msg" rows="3" required&gt;&lt;/textarea&gt;
+          
+          &lt;button type="submit"&gt;Send Message&lt;/button&gt;
+        &lt;/fieldset&gt;
+      &lt;/form&gt;
+    &lt;/aside&gt;
+  &lt;/main&gt;
+
+  &lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2026 Web Tech Student.&lt;/p&gt;
+  &lt;/footer&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+    <h3 style="margin-top: 40px; color: #2980b9;">Live Output:</h3>
+    <img src="output.png" alt="Live Output Screenshot"
+        style="width: 100%; border: 2px solid #34495e; border-radius: 5px; margin-top: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+
+</body>
+
+</html>
